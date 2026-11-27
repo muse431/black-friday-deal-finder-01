@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PriceCheck Friday — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="57 real Black Friday 2026 deals at Amazon, Best Buy, Walmart, Target and Dell — each with sale price, usual price, discount and an honest is-it-really-a-deal verdict. Prices checked Nov 27, 2026.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">BLACK FRIDAY · NOV 27, 2026 · CYBER MONDAY NOV 30</p>
+    <h1><span class="tag" aria-hidden="true">%</span> PriceCheck Friday</h1>
+    <p class="lede">Real Black Friday deals, priced and checked by hand today — with an
+      honest verdict on every one. No inflated “was” prices, no filler.</p>
+    <dl class="stats" aria-label="Sale at a glance">
+      <div><dt>Deals checked</dt><dd id="stat-deals">–</dd></div>
+      <div><dt>New lows</dt><dd id="stat-lows">–</dd></div>
+      <div><dt>Average discount</dt><dd id="stat-avg">–</dd></div>
+      <div><dt>Total savings if you bought one of each</dt><dd id="stat-saved">–</dd></div>
+      <div><dt>Stores</dt><dd id="stat-stores">–</dd></div>
+      <div><dt>Under $50</dt><dd id="stat-under50">–</dd></div>
+    </dl>
+    <p class="fresh">All prices checked <b>Nov 27, 2026</b> at the stores named.
+      Prices move hourly — confirm the price at checkout.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Find a deal">
+    <div class="controls-row">
+      <label class="search">Search
+        <input id="q" type="search" placeholder="Try “AirPods”, “OLED”, “LEGO”…"
+          autocomplete="off">
+      </label>
+      <label>Store
+        <select id="store"></select>
+      </label>
+      <label>Minimum discount
+        <select id="min-pct">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount</option>
+          <option value="lows">New lows first</option>
+          <option value="saved">Biggest $ saving</option>
+          <option value="priceAsc">Lowest price</option>
+          <option value="priceDesc">Highest price</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+      <label class="check"><input id="lows-only" type="checkbox"> New lows only</label>
+      <button id="reset" type="button">Reset</button>
+    </div>
+    <div id="chips" class="chips" role="group" aria-label="Category"></div>
+    <p id="result-count" class="count" aria-live="polite"></p>
+  </section>
+
+  <div id="list-view">
+    <section aria-label="Deals">
+      <div id="grid" class="grid"></div>
+    </section>
+    <div id="compare"></div>
+    <section class="method" aria-label="How we check">
+      <h2>How we check a deal</h2>
+      <ol>
+        <li><b>Read the price at the store</b> (or in a deal report that names the store) on Nov 27, 2026 — never from memory, never guessed.</li>
+        <li><b>Compare with the store’s own list price</b> and, where a tracker reported it, the price history. The discount on each card is computed from those two numbers.</li>
+        <li><b>Give an honest verdict:</b> ★ NEW LOW means the lowest price seen or 50%+ off a name brand; ✓ STRONG DEAL is a real 25–49% cut; ○ DECENT is a fair saving; – ROUTINE SALE is a small cut — buy it because you want it.</li>
+        <li><b>Show the source</b> on every card, and link out to the product at the store.</li>
+      </ol>
+      <p class="fine">PriceCheck Friday is an independent price guide. We are not affiliated
+        with Amazon, Best Buy, Walmart, Target, Dell or any brand shown, and we
+        take no commission on the links. Deals end when the store says so.</p>
+    </section>
+  </div>
+
+  <div id="detail" hidden></div>
+</main>
+
+<footer class="wrap">
+  <p>PriceCheck Friday · Black Friday 2026 deal finder · Prices checked Nov 27, 2026 ·
+    <a href="#/lows">New lows only</a> · <a href="#/">All deals</a></p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
